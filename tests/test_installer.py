@@ -36,7 +36,7 @@ class InstallerTest(unittest.TestCase):
         self.assertFalse(self.home.exists())
 
     def test_skill_conflict_preflight(self):
-        target = self.skills/"quality-gate"
+        target = self.skills/"yib-quality-gate"
         target.mkdir(parents=True)
         (target/"SKILL.md").write_text("Keep me")
         self.run_install(expected=1)

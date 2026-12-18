@@ -1,5 +1,5 @@
 ---
-name: context-optimizer
+name: yib-context-optimizer
 description: Reduce unnecessary context, tool output and repeated discovery when debugging, working in a large repository, or resuming a long session. Use for explicit context optimization or investigation with substantial unknown scope; not for trivial single-file edits.
 ---
 # Context optimizer

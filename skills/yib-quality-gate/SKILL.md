@@ -1,5 +1,5 @@
 ---
-name: quality-gate
+name: yib-quality-gate
 description: Verify code changes, review regressions, investigate failing checks or evaluate merge and release readiness using risk-based tests, security checks and reproducible evidence. Use for validation and code review; not for purely conceptual questions.
 ---
 # Quality gate

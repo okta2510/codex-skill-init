@@ -1,5 +1,5 @@
 ---
-name: project-memory
+name: yib-project-memory
 description: Resume phased development, checkpoint a long session, maintain concise project progress, record durable technical decisions or prepare handoff for another agent. Use when the user asks to resume or document project state, or at a meaningful milestone; not for every minor edit.
 ---
 # Project memory

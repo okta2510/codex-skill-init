@@ -1,5 +1,5 @@
 ---
-name: git-workflow
+name: yib-git-workflow
 description: Inspect Git changes, prepare scoped commits, manage explicitly authorized branch or remote operations, review PRs and diagnose CI failures. Use for Git, pull request and CI tasks; not for routine edits that do not request Git operations.
 ---
 # Git workflow

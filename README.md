@@ -57,19 +57,19 @@ For errors during copying, earlier completed installs can remain; fix the report
 Open the Codex Skills selector or type a skill name prefixed with a dollar sign:
 | Task | Example |
 |---|---|
-| Large repo / noisy failure | Use $context-optimizer to locate the auth regression with minimal discovery. |
-| Feature or fix | Use $smart-code-executor to fix tenant filtering, preserve existing APIs and add a regression test. |
-| Resume milestone | Use $project-memory to resume M03 from PROGRESS.md; verify current branch and pending work. |
-| Validate | Use $quality-gate to verify the changed API and report required CI checks. |
-| Git / CI | Use $git-workflow to inspect staged changes and diagnose failing CI. Do not commit or push. |
+| Large repo / noisy failure | Use $yib-context-optimizer to locate the auth regression with minimal discovery. |
+| Feature or fix | Use $yib-smart-code-executor to fix tenant filtering, preserve existing APIs and add a regression test. |
+| Resume milestone | Use $yib-project-memory to resume M03 from PROGRESS.md; verify current branch and pending work. |
+| Validate | Use $yib-quality-gate to verify the changed API and report required CI checks. |
+| Git / CI | Use $yib-git-workflow to inspect staged changes and diagnose failing CI. Do not commit or push. |
 
-You can use two skills together when both materially help; avoid invoking all five by default. Example: '$smart-code-executor fix the 403 bug; use $quality-gate to verify authorization regressions.' The skills are guidance, not hard runtime controls or token budgets. They cannot override required instructions or guarantee usage reductions.
+You can use two skills together when both materially help; avoid invoking all five by default. Example: '$yib-smart-code-executor fix the 403 bug; use $yib-quality-gate to verify authorization regressions.' The skills are guidance, not hard runtime controls or token budgets. They cannot override required instructions or guarantee usage reductions.
 
 ## Progressive disclosure
 - Metadata: short targeted triggers, visible during skill discovery.
 - SKILL.md: concise action workflow loaded when selected.
 - references/: situational detail read only when needed.
-- assets/: optional document templates for project-memory.
+- assets/: optional document templates for yib-project-memory.
 - AGENTS.md: minimal baseline; optionally install once globally.
 
 Use existing project conventions. Copy templates only as needed, not into every repository. Keep PROGRESS.md current, DECISIONS.md durable and HANDOFF.md short. Never store secrets in notes.

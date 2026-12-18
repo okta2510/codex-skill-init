@@ -1,5 +1,5 @@
 ---
-name: smart-code-executor
+name: yib-smart-code-executor
 description: Implement scoped code changes, bug fixes or features using existing repository conventions, focused discovery and minimal coherent patches. Use for implementation; not for read-only review, release actions or standalone planning.
 ---
 # Smart code executor

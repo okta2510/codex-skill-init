@@ -8,8 +8,8 @@ import sys
 import tempfile
 
 BASE = Path(__file__).resolve().parent
-NAMES = ("context-optimizer", "smart-code-executor", "project-memory",
-         "quality-gate", "git-workflow")
+NAMES = ("yib-context-optimizer", "yib-smart-code-executor", "yib-project-memory",
+         "yib-quality-gate", "yib-git-workflow")
 
 def snapshot(folder):
     if folder.is_symlink() or not folder.is_dir():
