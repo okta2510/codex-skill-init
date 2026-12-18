@@ -1,0 +1,4 @@
+interface:
+  display_name: "project memory"
+  short_description: "Focused workflow for project memory"
+  default_prompt: "Use $project-memory for the current task."

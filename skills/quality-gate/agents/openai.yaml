@@ -1,0 +1,4 @@
+interface:
+  display_name: "quality gate"
+  short_description: "Focused workflow for quality gate"
+  default_prompt: "Use $quality-gate for the current task."

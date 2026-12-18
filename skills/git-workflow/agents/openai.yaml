@@ -1,0 +1,4 @@
+interface:
+  display_name: "git workflow"
+  short_description: "Focused workflow for git workflow"
+  default_prompt: "Use $git-workflow for the current task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "context optimizer"
+  short_description: "Focused workflow for context optimizer"
+  default_prompt: "Use $context-optimizer for the current task."

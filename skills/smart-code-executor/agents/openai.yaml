@@ -1,0 +1,4 @@
+interface:
+  display_name: "smart code executor"
+  short_description: "Focused workflow for smart code executor"
+  default_prompt: "Use $smart-code-executor for the current task."
