@@ -13,3 +13,4 @@ description: Inspect Git changes, prepare scoped commits, manage explicitly auth
 - Report branch, commit or PR only if observed; distinguish local success from remote CI and deployment status. Do not claim a push, merge or release succeeded without confirmation.
 
 Read [references/operations.md](references/operations.md) for conflicts, CI or remote actions.
+For a CI failure whose root cause is unclear, use [yib-debugger](../yib-debugger/SKILL.md); use [yib-quality-gate](../yib-quality-gate/SKILL.md) when verifying a fix or release readiness.

@@ -27,7 +27,8 @@ class InstallerTest(unittest.TestCase):
 
     def test_install_and_rerun(self):
         self.run_install("--with-agents")
-        self.assertEqual(len(list(self.skills.glob("*/SKILL.md"))), 5)
+        self.assertEqual(len(list(self.skills.glob("*/SKILL.md"))), 6)
+        self.assertTrue((self.skills/"yib-debugger"/"SKILL.md").is_file())
         self.assertTrue((self.home/"AGENTS.md").is_file())
         self.assertIn("UNCHANGED", self.run_install("--with-agents").stdout)
 

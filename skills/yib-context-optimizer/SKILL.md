@@ -13,4 +13,4 @@ description: Reduce unnecessary context, tool output and repeated discovery when
 - For a long task, keep a brief working summary of known facts, changed paths and open questions. Do not reread unchanged evidence unless its version or relevance changed.
 - Report outcomes, evidence, blockers and the next step; omit routine narration and duplicate code.
 
-Read [references/discovery.md](references/discovery.md) only for large scans, noisy logs or context pressure. Do not load other skills merely to optimize context.
+Read [references/discovery.md](references/discovery.md) only for large scans, noisy logs or context pressure. When diagnosis is the main task, use [yib-debugger](../yib-debugger/SKILL.md); load other skills only when their work is part of the task, not for context reduction alone.

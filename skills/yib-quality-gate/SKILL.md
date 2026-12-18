@@ -12,4 +12,6 @@ description: Verify code changes, review regressions, investigate failing checks
 6. Check security-sensitive changes for authorization, input handling, secrets and dependency risks. Use non-production fixtures and do not run destructive tests on live systems.
 7. Report findings by severity and file/line when known, checks with PASS/FAIL/BLOCKED/NOT RUN, and remaining risk. Claim readiness only if required evidence supports it.
 
+Use [yib-debugger](../yib-debugger/SKILL.md) when a failure needs root-cause diagnosis or reproduction before gate selection. Use [yib-smart-code-executor](../yib-smart-code-executor/SKILL.md) if an authorized fix is part of the task.
+
 Read [references/risk-matrix.md](references/risk-matrix.md) for risk-based gate selection or release review.

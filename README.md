@@ -1,5 +1,5 @@
 # Codex Context Toolkit v1.0.0
-Five lightweight, instruction-only engineering skills for personal Codex use. Designed for multi-repository work, phased delivery, security and maintainability. No API keys, external services, network downloads, or package installation required at runtime.
+Six lightweight, instruction-only engineering skills for personal Codex use. Designed for multi-repository work, phased delivery, security and maintainability. No API keys, external services, network downloads, or package installation required at runtime.
 
 ## Install globally
 Extract the ZIP (or clone this repository) into a normal folder. Requires **Python 3.8+** (standard library only).
@@ -51,19 +51,20 @@ python3 install.py --skills-dir /path/to/skills --codex-home /path/to/codex --dr
 For errors during copying, earlier completed installs can remain; fix the reported cause and rerun. Do not run concurrent installers or edit target directories while installing. No administrator rights required.
 
 - **Update:** back up the affected skill directory outside any Codex discovery folder, then install the new copy.
-- **Uninstall:** move the five named directories you installed outside the discovery path; leave your other skills and `AGENTS.md` alone. Manually remove only the supplied global rules if desired.
+- **Uninstall:** move the six named directories you installed outside the discovery path; leave your other skills and `AGENTS.md` alone. Manually remove only the supplied global rules if desired.
 
 ## Use
 Open the Codex Skills selector or type a skill name prefixed with a dollar sign:
 | Task | Example |
 |---|---|
 | Large repo / noisy failure | Use $yib-context-optimizer to locate the auth regression with minimal discovery. |
+| Debug and focused fix | Use $yib-debugger to reproduce the auth regression, find its cause and make a focused fix. |
 | Feature or fix | Use $yib-smart-code-executor to fix tenant filtering, preserve existing APIs and add a regression test. |
 | Resume milestone | Use $yib-project-memory to resume M03 from PROGRESS.md; verify current branch and pending work. |
 | Validate | Use $yib-quality-gate to verify the changed API and report required CI checks. |
 | Git / CI | Use $yib-git-workflow to inspect staged changes and diagnose failing CI. Do not commit or push. |
 
-You can use two skills together when both materially help; avoid invoking all five by default. Example: '$yib-smart-code-executor fix the 403 bug; use $yib-quality-gate to verify authorization regressions.' The skills are guidance, not hard runtime controls or token budgets. They cannot override required instructions or guarantee usage reductions.
+Use multiple skills only when each has a distinct role in the task. For example, use $yib-debugger to establish the cause, then $yib-quality-gate to verify a security-sensitive fix; use $yib-context-optimizer only if discovery is broad or noisy. For library or platform behavior during debugging, use the already configured Context7 MCP to resolve the library and fetch current docs. Do not load unrelated skills just to optimize context. The skills are guidance, not hard runtime controls or token budgets. They cannot override required instructions or guarantee usage reductions.
 
 ## Progressive disclosure
 - Metadata: short targeted triggers, visible during skill discovery.
@@ -75,7 +76,7 @@ You can use two skills together when both materially help; avoid invoking all fi
 Use existing project conventions. Copy templates only as needed, not into every repository. Keep PROGRESS.md current, DECISIONS.md durable and HANDOFF.md short. Never store secrets in notes.
 
 ## Validation and measurement
-The five skill files passed the Skill Creator frontmatter validator. Run the offline installer tests:
+Run the offline installer tests:
 ```bash
 python3 -m unittest discover -s tests -v
 ```

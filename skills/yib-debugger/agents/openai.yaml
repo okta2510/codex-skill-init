@@ -1,0 +1,4 @@
+interface:
+  display_name: "debugger"
+  short_description: "Evidence-led debugging and focused fixes"
+  default_prompt: "Use $yib-debugger to reproduce the failure, find its cause, and apply a focused fix."

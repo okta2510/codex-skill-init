@@ -12,3 +12,4 @@ description: Resume phased development, checkpoint a long session, maintain conc
 - Preserve user-authored documentation. Do not commit or publish memory files without authorization.
 
 Copy only the needed template from [assets/PROGRESS.md](assets/PROGRESS.md), [assets/DECISIONS.md](assets/DECISIONS.md) or [assets/HANDOFF.md](assets/HANDOFF.md). Read [references/resume.md](references/resume.md) only for stale or conflicting notes.
+For a resumed defect, use [yib-debugger](../yib-debugger/SKILL.md) if its cause is unresolved; use [yib-context-optimizer](../yib-context-optimizer/SKILL.md) when repository discovery or session context is substantial.

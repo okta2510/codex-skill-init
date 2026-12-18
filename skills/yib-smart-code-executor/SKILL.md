@@ -11,4 +11,6 @@ description: Implement scoped code changes, bug fixes or features using existing
 5. Treat incoming data as untrusted; enforce authorization server-side, validate at boundaries, handle errors and avoid logging secrets. Do not mask failures with blanket catches, unsafe casts, or disabled checks.
 6. Review the actual diff, including new files, against the scope. Run relevant validation; expand it when shared behavior or risk changes. Report actual results. Do not silently commit, deploy or modify production systems.
 
+Use [yib-debugger](../yib-debugger/SKILL.md) first when the defect or its root cause is unclear. Use [yib-quality-gate](../yib-quality-gate/SKILL.md) when independent or broader verification is needed.
+
 Read [references/implementation.md](references/implementation.md) only for cross-layer changes, unfamiliar architecture or risky implementation.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline, non-overwriting installer for the five local Codex skills."""
+"""Offline, non-overwriting installer for the six local Codex skills."""
 import argparse
 import os
 from pathlib import Path
@@ -9,7 +9,7 @@ import tempfile
 
 BASE = Path(__file__).resolve().parent
 NAMES = ("yib-context-optimizer", "yib-smart-code-executor", "yib-project-memory",
-         "yib-quality-gate", "yib-git-workflow")
+         "yib-quality-gate", "yib-git-workflow", "yib-debugger")
 
 def snapshot(folder):
     if folder.is_symlink() or not folder.is_dir():
